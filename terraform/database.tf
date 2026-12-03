@@ -12,6 +12,6 @@ module "postgres" {
 
   use_azure               = var.deploy_azure_backing_services
   azure_enable_monitoring = false
-  server_version          = "14"
-  server_docker_image     = "postgres:14-alpine"
+  server_version          = "18"
+  server_docker_image     = "postgres:18-alpine"
 }
